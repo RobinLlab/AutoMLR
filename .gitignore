@@ -1,0 +1,14 @@
+.DS_Store
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rcheck/
+*.tar.gz
+AutoMLR_*/
+tmp/
+responses/
+outputs/
+reports/
+automlr_logs/
+CRAN-SUBMISSION

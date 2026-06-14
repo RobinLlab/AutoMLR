@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="360" viewBox="0 0 1160 360">
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#4F6D7A"/>
+    </marker>
+    <style>
+      .box { fill:#FBFAF7; stroke:#7E9AA6; stroke-width:2; rx:12; }
+      .box2 { fill:#F7F4EF; stroke:#9BAE9A; stroke-width:2; rx:12; }
+      .title { font:700 20px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; fill:#3F3A37; }
+      .text { font:15px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; fill:#3F3A37; }
+      .small { font:13px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; fill:#5F5752; }
+      .arrow { stroke:#4F6D7A; stroke-width:3; fill:none; marker-end:url(#arrow); }
+    </style>
+  </defs>
+  <rect x="20" y="30" width="190" height="250" class="box"/>
+  <text x="45" y="70" class="title">1. Prepare data</text>
+  <text x="45" y="110" class="text">Multi-cohort input</text>
+  <text x="45" y="137" class="text">Survival time/status</text>
+  <text x="45" y="164" class="text">Shared features</text>
+  <text x="45" y="220" class="small">prepare_cohort_input()</text>
+
+  <path d="M220 155 H295" class="arrow"/>
+  <rect x="305" y="30" width="210" height="250" class="box2"/>
+  <text x="332" y="70" class="title">2. Base models</text>
+  <text x="332" y="110" class="text">18 default variants</text>
+  <text x="332" y="137" class="text">LOOCV C-index</text>
+  <text x="332" y="164" class="text">Failure/stability checks</text>
+  <text x="332" y="220" class="small">fit_surv_ensemble()</text>
+
+  <path d="M525 155 H600" class="arrow"/>
+  <rect x="610" y="30" width="220" height="250" class="box"/>
+  <text x="637" y="70" class="title">3. Combination</text>
+  <text x="637" y="110" class="text">Single + two-model</text>
+  <text x="637" y="137" class="text">C-index ranking</text>
+  <text x="637" y="164" class="text">Cohort diagnostics</text>
+  <text x="637" y="220" class="small">best_subset selector</text>
+
+  <path d="M840 155 H915" class="arrow"/>
+  <rect x="925" y="30" width="215" height="250" class="box2"/>
+  <text x="952" y="70" class="title">4. Export</text>
+  <text x="952" y="110" class="text">HTML report</text>
+  <text x="952" y="137" class="text">Publication figures</text>
+  <text x="952" y="164" class="text">Bilingual summaries</text>
+  <text x="952" y="220" class="small">export_surv_results()</text>
+
+  <rect x="305" y="300" width="525" height="40" fill="#D8C99B" opacity="0.35" stroke="#C6A27E"/>
+  <text x="330" y="325" class="small">Optional upper-bound exploration: extreme_surv_screen() + export_extreme_screen_results()</text>
+</svg>
